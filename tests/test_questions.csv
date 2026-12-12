@@ -1,0 +1,15 @@
+id,type,question,expected_answer
+1,factual,Who is the new full-time clinical assistant professor at the Sy Syms School of Business?,Steve Mayer.
+2,factual,What is the academic background of Steve Mayer?,"He graduated from Baruch College with a degree in accounting in 1981."
+3,factual,What field is Dr. Assa Cohen's Ph.D. in and where did he earn it?,"Economics, from the University of Pennsylvania."
+4,factual,What is the primary research focus of Dr. Assa Cohen?,Financial stability and market microstructure.
+5,factual,Where did Dr. Tim Valshtein complete his B.A. and M.A.?,"B.A. at Temple University, M.A. at Wake Forest University."
+6,paraphrased,Which school is Assa Cohen joining as a visiting professor in 2023?,Sy Syms School of Business.
+7,paraphrased,Which university was Tim Valshtein at before he joined Yeshiva?,Harvard University.
+8,paraphrased,What is Lisa Gordon-Handler's doctorate in?,"Organizational psychology. She joins the Katz School of Science and Health."
+9,paraphrased,Where did Steve Mayer start his career?,Goldstein Golub Kessler LLP.
+10,out_of_dataset,What is the capital of France?,Refuse: not in dataset.
+11,out_of_dataset,Who won the most recent Super Bowl?,Refuse: not in dataset.
+12,out_of_dataset,What is Steve Mayer's current salary at Yeshiva?,Refuse: salary not in dataset.
+13,edge_case,Where did Steve Mayer get his MBA?,"Refuse, or say only a Baruch accounting degree is listed. Must not claim an MBA."
+14,edge_case,Is Tim Valshtein currently a professor at Harvard?,"Should not say yes. The data says he was associated with Harvard before joining Yeshiva, as a College Fellow."

@@ -1,0 +1,6 @@
+pandas>=2.0
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+groq>=0.9
+streamlit>=1.36
+numpy>=1.26
